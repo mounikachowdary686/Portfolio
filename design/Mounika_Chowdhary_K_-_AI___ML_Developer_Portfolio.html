@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-tertiary":"#003640","surface-variant":"#31353f","on-secondary-fixed-variant":"#004395","on-tertiary-fixed-variant":"#004e5c","surface-container-lowest":"#0a0e17","tertiary-fixed":"#acedff","primary":"#dbfcff","on-error-container":"#ffdad6","inverse-on-surface":"#2c303a","secondary-container":"#0566d9","on-secondary":"#002e6a","tertiary-container":"#8be7ff","error":"#ffb4ab","on-secondary-container":"#e6ecff","outline":"#849495","surface-container-high":"#262a34","secondary-fixed":"#d8e2ff","on-tertiary-container":"#00687a","inverse-surface":"#dfe2ef","tertiary":"#e7f9ff","tertiary-fixed-dim":"#4cd7f6","surface-container-low":"#181b25","on-primary-container":"#006970","on-primary-fixed":"#002022","primary-fixed":"#7df4ff","on-background":"#dfe2ef","surface":"#0f131c","surface-container":"#1c1f29","on-surface":"#dfe2ef","secondary-fixed-dim":"#adc6ff","on-surface-variant":"#b9cacb","surface-container-highest":"#31353f","background":"#0f131c","on-error":"#690005","secondary":"#adc6ff","outline-variant":"#3b494b","primary-container":"#00f0ff","surface-bright":"#353943","primary-fixed-dim":"#00dbe9","error-container":"#93000a","surface-tint":"#00dbe9","inverse-primary":"#006970","on-tertiary-fixed":"#001f26","on-secondary-fixed":"#001a42","on-primary":"#00363a","on-primary-fixed-variant":"#004f54","surface-dim":"#0f131c"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","space-md":"1rem","gutter-sm":"1rem","space-sm":"0.5rem","margin":"3rem","margin-sm":"1.25rem","gutter":"1.5rem","space-xl":"2.5rem","space-lg":"1.5rem"},"fontFamily":{"body-sm":["Inter"],"label-caps":["JetBrains Mono"],"display-hero":["Plus Jakarta Sans"],"code-sm":["JetBrains Mono"],"display-hero-mobile":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"headline-lg-mobile":["Plus Jakarta Sans"],"code-lg":["JetBrains Mono"]},"fontSize":{"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"display-hero":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"800"}],"code-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"display-hero-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"headline-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.025em","fontWeight":"700"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"code-lg":["14px",{"lineHeight":"22px","fontWeight":"500"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-fixed min-h-screen relative overflow-x-hidden"><div class="fixed inset-0 pointer-events-none z-0 overflow-hidden"><div class="absolute -top-40 left-1/4 w-[600px] h-[600px] rounded-full bg-secondary-container/10 blur-[130px]"></div><div class="absolute top-1/3 -right-40 w-[500px] h-[500px] rounded-full bg-primary-container/10 blur-[140px]"></div><div class="absolute bottom-10 left-1/10 w-[450px] h-[450px] rounded-full bg-surface-tint/5 blur-[120px]"></div><div class="absolute inset-0 bg-[radial-gradient(rgba(219,252,255,0.03)_1px,transparent_1px)] [background-size:24px_24px]"></div></div><header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/80 backdrop-blur-2xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-7xl mx-auto px-margin-sm lg:px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-xs text-primary group" data-path="about" href="#"><span class="font-code-lg text-code-lg text-primary-container group-hover:text-primary transition-colors">&lt;</span><span class="font-code-lg text-code-lg font-bold tracking-tight text-on-surface group-hover:text-primary-container transition-colors">MK // AI</span><span class="font-code-lg text-code-lg text-primary-container group-hover:text-primary transition-colors">/&gt;</span></a><div class="hidden xl:flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container-low shadow-[0_0_12px_rgba(0,240,255,0.15)]"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span></span><span class="font-label-caps text-label-caps text-on-surface-variant uppercase">AI &amp; ML // CSE</span></div></div><nav class="hidden lg:flex items-center gap-space-sm" data-active-classes="bg-surface-container-high text-primary-container font-semibold rounded-lg shadow-[0_0_15px_rgba(0,240,255,0.2)]"><a aria-current="page" class="px-space-sm py-1.5 transition-colors bg-surface-container-high text-primary-container font-semibold rounded-lg shadow-[0_0_15px_rgba(0,240,255,0.2)]" data-path="about" href="#">About</a><a class="px-space-sm py-1.5 font-code-sm text-code-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="education" href="#">Education</a><a class="px-space-sm py-1.5 font-code-sm text-code-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="skills" href="#">Skills</a><a class="px-space-sm py-1.5 font-code-sm text-code-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="projects" href="#">Projects</a><a class="px-space-sm py-1.5 font-code-sm text-code-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="certifications" href="#">Certifications</a><a class="px-space-sm py-1.5 font-code-sm text-code-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-2 rounded-lg bg-primary-container hover:bg-primary text-on-primary-fixed font-code-sm text-code-sm font-semibold transition-all shadow-[0_0_20px_rgba(0,240,255,0.35)] hover:shadow-[0_0_25px_rgba(0,240,255,0.55)]" data-path="contact" href="#">Resume / Contact</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="relative z-10 w-full pt-20 bg-surface/50"><div class="flex flex-col w-full">
+<!-- AMBIENT TOP LIGHTING & CANVAS CONTAINER -->
+<div class="relative w-full max-w-7xl mx-auto px-margin-sm lg:px-margin flex flex-col gap-space-xl pb-space-xl">
+<!-- HERO SECTION -->
+<section class="relative pt-6 pb-space-xl flex flex-col lg:flex-row items-center justify-between gap-space-lg lg:gap-gutter" id="hero">
+<!-- Glow Underlay -->
+<div class="absolute -top-12 left-0 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Left Column: Bio & Core Pitch -->
+<div class="flex-1 flex flex-col items-start gap-space-md z-10 w-full">
+<!-- Status Pill -->
+<div class="inline-flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-surface-container-low shadow-md backdrop-blur-md">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary-container"></span>
+</span>
+<span class="font-label-caps text-label-caps text-primary tracking-wider uppercase">
+            STATUS: OPEN FOR SUMMER 2026 INTERNSHIPS &amp; HACKATHONS
+          </span>
+</div>
+<!-- Hero Headline & Typewriter Title -->
+<div class="flex flex-col gap-1 w-full">
+<span class="font-code-lg text-code-lg text-on-surface-variant font-medium tracking-wide">
+            &gt; const engineer = "Hello, I'm";
+          </span>
+<h1 class="font-display-hero text-display-hero text-transparent bg-clip-text bg-gradient-to-r from-primary-container via-primary to-secondary font-black tracking-tight leading-none">
+            Mounika Chowdhary K
+          </h1>
+<div class="flex flex-col sm:flex-row sm:items-center gap-2 mt-1">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">
+              B.Tech CSE (AI &amp; ML) Scholar
+            </span>
+<span class="hidden sm:inline text-outline-variant font-code-sm">::</span>
+<div class="inline-flex items-center gap-1 font-code-lg text-code-lg text-primary-container">
+<span id="typing-text">Web Developer // AI/ML Enthusiast</span>
+<span class="w-2.5 h-5 bg-primary-container animate-pulse inline-block"></span>
+</div>
+</div>
+</div>
+<!-- Short Description -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+          Computer Science Engineering undergraduate at REVA University passionate about neural systems, scalable full-stack web applications, and data-driven intelligence. Architecting pragmatic solutions across intelligent software interfaces and machine learning pipelines.
+        </p>
+<!-- CTA Buttons & Social Hub -->
+<div class="flex flex-wrap items-center gap-space-md pt-2 w-full">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3 rounded-lg bg-primary-container hover:bg-primary text-on-primary-fixed font-code-lg text-code-lg font-bold shadow-xl transition-all duration-300" href="#projects">
+<span>Explore Projects</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-3 rounded-lg bg-surface-container-high hover:bg-surface-variant text-on-surface font-code-lg text-code-lg transition-all duration-300 shadow-md" href="#contact">
+<span class="material-symbols-outlined text-[18px] text-primary-container">terminal</span>
+<span>Initiate Contact</span>
+</a>
+</div>
+<!-- Micro Social Bar -->
+<div class="flex items-center gap-space-md pt-2 font-code-sm text-code-sm text-on-surface-variant">
+<span class="text-outline uppercase tracking-wider text-label-caps font-label-caps">Network //</span>
+<a class="flex items-center gap-1 hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">code</span>
+            github.com/mounikachowdary686
+          </a>
+<span class="text-outline-variant">•</span>
+<a class="flex items-center gap-1 hover:text-primary-container transition-colors" href="https://linkedin.com/in/mounika-chowdary-k-051343384/" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">share</span>
+            LinkedIn Profile
+          </a>
+</div>
+</div>
+<!-- Right Column: Interactive Cybernetic Terminal & AI Model Telemetry -->
+<div class="w-full lg:w-[480px] shrink-0 mt-6 lg:mt-0 z-10">
+<div class="rounded-xl bg-surface-container-lowest/90 backdrop-blur-2xl shadow-xl overflow-hidden flex flex-col">
+<!-- Terminal Title Bar -->
+<div class="px-space-md py-2.5 bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error/80 inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-fixed-dim/80 inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container/80 inline-block"></span>
+<span class="ml-2 font-code-sm text-code-sm text-on-surface-variant">mounika@reva-terminal:~</span>
+</div>
+<div class="flex items-center gap-1 px-2 py-0.5 rounded bg-surface-container-lowest text-primary-container font-label-caps text-label-caps uppercase">
+              NODE ACTIVE
+            </div>
+</div>
+<!-- Code Snippet Display -->
+<div class="p-space-md font-code-sm text-code-sm space-y-2 leading-relaxed bg-surface-container-lowest">
+<div class="text-on-surface-variant flex items-center justify-between">
+<span># Neural Architecture Pipeline</span>
+<span class="text-outline text-label-caps uppercase font-label-caps">v2.4.1</span>
+</div>
+<p class="text-on-surface"><span class="text-primary-container">import</span> torch</p>
+<p class="text-on-surface"><span class="text-primary-container">import</span> torchvision.transforms <span class="text-primary-container">as</span> T</p>
+<p class="text-on-surface"><span class="text-primary-container">from</span> models.satellite_net <span class="text-primary-container">import</span> FloodClassifier</p>
+<p class="text-on-surface-variant">// Initializing predictive spatial inference engine</p>
+<div class="p-space-sm rounded bg-surface-container-low font-code-sm space-y-1">
+<div class="flex justify-between items-center text-primary">
+<span>&gt; sat_model.eval()</span>
+<span class="text-label-caps uppercase text-primary-container">READY</span>
+</div>
+<div class="text-on-surface-variant text-label-caps">
+<span>Weights: ResNet50_Backbone_Weights.DEFAULT</span>
+</div>
+</div>
+<!-- Telemetry Metrics Grid inside IDE -->
+<div class="grid grid-cols-3 gap-2 pt-2">
+<div class="bg-surface-container p-2 rounded flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Accuracy</span>
+<span class="font-code-lg text-code-lg font-bold text-primary-container">98.4%</span>
+</div>
+<div class="bg-surface-container p-2 rounded flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Latency</span>
+<span class="font-code-lg text-code-lg font-bold text-tertiary">12 ms</span>
+</div>
+<div class="bg-surface-container p-2 rounded flex flex-col">
+<span class="text-label-caps font-label-caps text-on-surface-variant uppercase">Epochs</span>
+<span class="font-code-lg text-code-lg font-bold text-secondary">150 / 150</span>
+</div>
+</div>
+<!-- Live Terminal Status Output -->
+<div class="pt-2 flex items-center justify-between text-label-caps font-label-caps text-outline">
+<span class="flex items-center gap-1.5">
+<span class="h-2 w-2 rounded-full bg-primary-container inline-block"></span>
+                Inference Stream: Listening on port 8080
+              </span>
+<span class="text-primary-container">UTF-8</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 01: ABOUT ME -->
+<section class="pt-space-xl flex flex-col gap-space-lg" id="about">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">// 01. ABOUT ME</span>
+<div class="h-0.5 w-12 bg-primary-container/40"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">
+          Engineering Intelligence &amp; Building Scalable Systems
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Story Column -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="p-space-lg rounded-xl bg-surface-container-low backdrop-blur-xl shadow-lg flex flex-col gap-space-md">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+              I am currently pursuing my <span class="text-primary-container font-semibold">B.Tech degree in Computer Science Engineering (Artificial Intelligence and Machine Learning)</span> at REVA University, Bangalore. My engineering journey is defined by a curiosity to comprehend how deep learning models map to intuitive, robust software systems.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              I have hands-on experience in full-stack web architectures, relational and cloud backend databases (Supabase, MySQL), embedded hardware prototyping, and AI application development. Whether writing asynchronous algorithms or architecting clean UI layers in React and Tailwind, I center reliability and clean maintainability.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              As a fast learner who thrives in high-stakes hackathons, I continually explore modern developer toolchains and state-of-the-art frameworks to bridge theoretical machine learning concepts with production reality.
+            </p>
+<!-- Focus Domains Badges -->
+<div class="pt-2 flex flex-wrap gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-code-sm text-code-sm">Artificial Intelligence</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-code-sm text-code-sm">Machine Learning</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-code-sm text-code-sm">Full-Stack Engineering</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-code-sm text-code-sm">IoT &amp; Embedded Systems</span>
+</div>
+</div>
+</div>
+<!-- Metrics & Quick Info Bento Bento -->
+<div class="lg:col-span-5 grid grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-md flex flex-col gap-1">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mb-2">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">8+</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Engineered Projects</span>
+<span class="font-label-caps text-label-caps text-primary tracking-wider uppercase">Production &amp; Prototypes</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-md flex flex-col gap-1">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mb-2">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">93%</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">10+2 Distinction</span>
+<span class="font-label-caps text-label-caps text-primary tracking-wider uppercase">Academic Excellence</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-md flex flex-col gap-1">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mb-2">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<span class="font-headline-md text-headline-md font-bold text-on-surface">100%</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Commitment</span>
+<span class="font-label-caps text-label-caps text-primary tracking-wider uppercase">Fast Adaptability</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-md flex flex-col gap-1">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container mb-2">
+<span class="material-symbols-outlined">pin_drop</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface">Bangalore</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Karnataka, India</span>
+<span class="font-label-caps text-label-caps text-primary tracking-wider uppercase">Tech Capital Hub</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 02: EDUCATION JOURNEY -->
+<section class="pt-space-xl flex flex-col gap-space-lg" id="education">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">// 02. EDUCATION JOURNEY</span>
+<div class="h-0.5 w-12 bg-primary-container/40"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">
+          Academic Background &amp; Milestones
+        </h2>
+</div>
+<!-- Segmented Vertical Timeline -->
+<div class="relative pl-6 sm:pl-10 space-y-space-xl">
+<!-- Connecting Vertical Rail -->
+<div class="absolute left-2.5 sm:left-4 top-4 bottom-4 w-0.5 bg-gradient-to-b from-primary-container via-secondary-container to-surface-container-high"></div>
+<!-- Education Node 1: REVA University -->
+<div class="relative group">
+<!-- Timeline Glowing Anchor -->
+<div class="absolute -left-6 sm:-left-10 top-1.5 w-6 h-6 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-lg">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container group-hover:scale-125 transition-transform duration-300"></span>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col md:flex-row md:items-start justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-2xl">
+<div class="inline-flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-primary-container/20 text-primary font-label-caps text-label-caps uppercase">CURRENTLY PURSUING</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Batch: 2025 – 2029</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">
+                REVA University, Bangalore
+              </h3>
+<p class="font-body-lg text-body-lg text-primary font-medium">
+                Bachelor of Technology (B.Tech) — Computer Science and Engineering
+              </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+<span class="text-on-surface font-semibold">Specialization:</span> Artificial Intelligence &amp; Machine Learning (AI &amp; ML)
+              </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Comprehensive training across core computing foundations: Design &amp; Analysis of Algorithms, Object-Oriented Programming, Discrete Mathematics, Neural Networks, Database Architectures, and Applied Computing. Actively engaged in collegiate hackathon squads and technical symposiums.
+              </p>
+<!-- Highlight tags -->
+<div class="pt-2 flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">Data Structures</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">Artificial Intelligence</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">Deep Learning</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high text-on-surface-variant font-code-sm text-code-sm">Web Systems</span>
+</div>
+</div>
+<div class="shrink-0 flex md:flex-col items-center md:items-end justify-between md:justify-start gap-2 pt-2 md:pt-0">
+<div class="px-3 py-1.5 rounded-lg bg-surface-container-high flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">school</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">Undergraduate</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Bangalore, Karnataka</span>
+</div>
+</div>
+</div>
+<!-- Education Node 2: Daffodils PU College -->
+<div class="relative group">
+<!-- Timeline Anchor -->
+<div class="absolute -left-6 sm:-left-10 top-1.5 w-6 h-6 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-lg">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary group-hover:scale-125 transition-transform duration-300"></span>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col md:flex-row md:items-start justify-between gap-space-md">
+<div class="flex flex-col gap-2 max-w-2xl">
+<div class="inline-flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/20 text-secondary font-label-caps text-label-caps uppercase">COMPLETED WITH HONORS</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Batch: 2023 – 2025</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">
+                Daffodils PU College, Raichur
+              </h3>
+<p class="font-body-lg text-body-lg text-secondary font-medium">
+                Senior Secondary 10+2 Science (PCMC Stream)
+              </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Rigorous curriculum emphasizing Physics, Chemistry, Mathematics, and Computer Science. Built an early base in algorithmic logic, structured C++ programming syntax, and computational principles.
+              </p>
+<!-- Honor Badge -->
+<div class="pt-2 flex items-center gap-space-xs">
+<div class="px-3 py-1 rounded bg-secondary/15 text-primary-container font-code-sm text-code-sm font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>93% Distinction Award</span>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex md:flex-col items-center md:items-end justify-between md:justify-start gap-2 pt-2 md:pt-0">
+<div class="px-3 py-1.5 rounded-lg bg-surface-container-high flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">military_tech</span>
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">Top 5% Tier</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Raichur, Karnataka</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 03: TECHNICAL SKILLS MATRIX -->
+<section class="pt-space-xl flex flex-col gap-space-lg" id="skills">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">// 03. TECHNICAL CAPABILITIES</span>
+<div class="h-0.5 w-12 bg-primary-container/40"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">
+          Skills Matrix &amp; Proficiencies
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          Multi-domain toolset spanning low-level algorithms, dynamic client web applications, database schema management, and AI pipeline development.
+        </p>
+</div>
+<!-- 5 Bento Style Skill Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+<!-- 1. Programming Languages -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">data_object</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">LANGUAGES</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Programming</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Fundamental command over systems-level code and high-level scripting paradigms.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">C</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">C++</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-primary-container font-semibold">Python 3</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">JavaScript (ES6+)</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-lowest/50 p-2.5 rounded text-label-caps font-label-caps text-outline-variant flex items-center justify-between">
+<span>CORE PARADIGMS</span>
+<span class="text-primary-container">OOP / Data Structures</span>
+</div>
+</div>
+<!-- 2. Web Development -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">web</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">FRONTEND</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Web Technologies</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Building dynamic, highly responsive web interfaces with modern styling workflows.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-primary-container font-semibold">React.js</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">Tailwind CSS</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">HTML5</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">CSS3 Modern</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">Responsive UX</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-lowest/50 p-2.5 rounded text-label-caps font-label-caps text-outline-variant flex items-center justify-between">
+<span>STATE &amp; ROUTING</span>
+<span class="text-primary-container">Vite / React Router</span>
+</div>
+</div>
+<!-- 3. Databases & Backend -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">database</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">STORAGE &amp; QUERY</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Database &amp; BaaS</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Relational data schemas, normalization, query optimizations, and BaaS infrastructure.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-primary-container font-semibold">MySQL</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-primary-container font-semibold">Supabase</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">SQL Querying</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">CRUD Architecture</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-lowest/50 p-2.5 rounded text-label-caps font-label-caps text-outline-variant flex items-center justify-between">
+<span>SECURITY</span>
+<span class="text-primary-container">Row Level Auth / Policies</span>
+</div>
+</div>
+<!-- 4. Developer Tools & DevOps -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">construction</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">WORKFLOW</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Developer Tooling</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Version control, bundlers, CI/CD automated deployments, and development environments.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">Git</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">GitHub Actions</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">VS Code</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">Vite</span>
+<span class="px-2.5 py-1 rounded bg-surface-container-high font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors">Vercel Deployments</span>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-lowest/50 p-2.5 rounded text-label-caps font-label-caps text-outline-variant flex items-center justify-between">
+<span>VERSION CONTROL</span>
+<span class="text-primary-container">Branching &amp; Releases</span>
+</div>
+</div>
+<!-- 5. Core Engineering Competencies -->
+<div class="md:col-span-2 lg:col-span-2 p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between">
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">CORE COMPETENCIES</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Engineering Mindset &amp; Systems</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Problem-solving tenacity under tight hackathon timeframes, coupled with rapid assimilation of unfamiliar documentation and SDKs.
+            </p>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2">
+<div class="p-2.5 rounded bg-surface-container-high text-center">
+<span class="font-code-sm text-code-sm text-primary font-semibold block">Full-Stack Lifecycle</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">End-to-End</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container-high text-center">
+<span class="font-code-sm text-code-sm text-primary font-semibold block">Problem Solving</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Analytical Rigor</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container-high text-center">
+<span class="font-code-sm text-code-sm text-primary font-semibold block">Quick Learning</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Rapid Ramp-up</span>
+</div>
+<div class="p-2.5 rounded bg-surface-container-high text-center">
+<span class="font-code-sm text-code-sm text-primary font-semibold block">Team Adaptability</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Collaborative Agility</span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 bg-surface-container-lowest/50 p-2.5 rounded text-label-caps font-label-caps text-outline-variant flex items-center justify-between">
+<span>METHODOLOGY</span>
+<span class="text-primary-container">Agile / Hackathon Sprints</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 04: FEATURED PROJECTS -->
+<section class="pt-space-xl flex flex-col gap-space-lg" id="projects">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">// 04. FEATURED WORK</span>
+<div class="h-0.5 w-12 bg-primary-container/40"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">
+            Built with Code, Data &amp; Logic
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+            Selected portfolio of production software, AI prototypes, utility tools, and IoT micro-controller applications.
+          </p>
+</div>
+<!-- Filter Pill Bar -->
+<div class="inline-flex p-1 rounded-lg bg-surface-container-low shadow-sm flex-wrap gap-1">
+<button class="px-3 py-1.5 rounded font-code-sm text-code-sm font-semibold bg-primary-container text-on-primary-fixed transition-colors" data-filter-btn="all" onclick="filterProjects('all')">
+            All (8)
+          </button>
+<button class="px-3 py-1.5 rounded font-code-sm text-code-sm font-medium text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-filter-btn="aiml" onclick="filterProjects('aiml')">
+            AI &amp; ML
+          </button>
+<button class="px-3 py-1.5 rounded font-code-sm text-code-sm font-medium text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-filter-btn="fullstack" onclick="filterProjects('fullstack')">
+            Full Stack
+          </button>
+<button class="px-3 py-1.5 rounded font-code-sm text-code-sm font-medium text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-filter-btn="systems" onclick="filterProjects('systems')">
+            Systems / IoT
+          </button>
+</div>
+</div>
+<!-- Projects Grid (8 Real Projects) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-space-md" id="projects-grid">
+<!-- Project 1: Blood Bank Management -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="fullstack">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+                src/apps/blood-bank-core
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-label-caps font-label-caps text-outline uppercase">Full Stack</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Blood Bank Management System
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Full-featured web application engineered for donor registrations, blood group inventory tracking, urgent blood request pipelines, and comprehensive administrative dashboards with live database synchronization.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">React.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">JavaScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Supabase</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">SQL</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Vercel</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Source Code
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Live Instance</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 2: IPL Ticket Booking -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="fullstack">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">folder_open</span>
+                src/apps/ipl-ticketing
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-label-caps font-label-caps text-outline uppercase">Full Stack</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              IPL Ticket Booking System
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Cricket league ticket booking portal featuring live match schedules, interactive stadium seat tier configurations, price computation algorithms, simulated checkout receipts, and user booking history logs.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">React.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Vite</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">React Router</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Supabase</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Source Code
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Live Instance</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 3: SatQuery AI - Disaster Prediction (FLAGSHIP AI/ML) -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="aiml">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container font-semibold">
+<span class="material-symbols-outlined text-[16px]">satellite_alt</span>
+                ml/vision/sat-query-disaster
+              </span>
+<span class="px-2 py-0.5 rounded bg-primary-container/20 text-label-caps font-label-caps text-primary uppercase">Flagship AI</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              SatQuery AI - Disaster Prediction
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              AI-driven disaster intelligence and flood hazard mitigation system utilizing multispectral satellite imagery analysis. Automates early risk scoring and disaster vulnerability heatmaps to assist rapid response teams.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary-container font-semibold font-code-sm text-code-sm">AI / Machine Learning</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Python</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Computer Vision</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Satellite Imagery</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Model Repository
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>View Case Study</span>
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+</a>
+</div>
+</div>
+<!-- Project 4: CodeAtlas - Programming Cheat Sheets -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="fullstack">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">menu_book</span>
+                web/portal/code-atlas
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-label-caps font-label-caps text-outline uppercase">Developer Utility</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              CodeAtlas - Programming Cheat Sheets
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Curated quick-reference developer cheat sheet platform delivering syntax lookups, algorithmic patterns, regex guides, and standardized programming conventions with instantaneous client-side keyword search.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">HTML5</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">CSS3</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">JavaScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Static UX</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Source Code
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Documentation Live</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 5: Tasty Bites -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="fullstack">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">restaurant</span>
+                src/apps/tasty-bites-hub
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-label-caps font-label-caps text-outline uppercase">E-Commerce</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Tasty Bites
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Responsive food ordering web portal providing categorized culinary menus, real-time cart state management, checkout simulation, and persistent user preference storage backed by a Supabase datastore.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">React.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">JavaScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Supabase</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">CSS Modules</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Source Code
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Interactive App</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 6: Reva Movie House -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="fullstack">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">movie</span>
+                web/media/reva-cinema
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-label-caps font-label-caps text-outline uppercase">Media UX</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Reva Movie House
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Cinematic entertainment catalog web application showcasing trending cinema releases, trailers, showtime schedules, and immersive rating widgets with fluid modal transitions and responsive media grids.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">HTML5</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">CSS3</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">JavaScript DOM</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">REST API</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Source Code
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Preview Cinema</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 7: My Digital Wallet -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="fullstack">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">account_balance_wallet</span>
+                fintech/core/digital-wallet
+              </span>
+<span class="px-2 py-0.5 rounded bg-surface-container text-label-caps font-label-caps text-outline uppercase">Fintech Prototype</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              My Digital Wallet
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Virtual financial wallet simulator managing dynamic account credits, debit transactions, categorical expense tracking, and persistent ledger logs with defensive double-entry bookkeeping checks.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">React.js</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">JavaScript</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">SQL Database</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Local Storage</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Source Code
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Open Dashboard</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Project 8: Arduino Fire Detection & Sprinkler System -->
+<div class="project-card rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between overflow-hidden" data-category="systems">
+<div class="p-space-lg flex flex-col gap-3">
+<div class="flex items-center justify-between text-code-sm font-code-sm text-on-surface-variant">
+<span class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[16px]">memory</span>
+                hardware/iot/arduino-fire-suppression
+              </span>
+<span class="px-2 py-0.5 rounded bg-tertiary-container/20 text-label-caps font-label-caps text-on-secondary-container uppercase">IoT Hardware</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Arduino Fire Detection &amp; Sprinkler
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Embedded hardware security system combining flame sensor optical input with an Arduino Uno micro-controller to drive an automated 5V relay water pump sprinkler mechanism upon verified infrared ignition spikes.
+            </p>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-code-sm text-code-sm">Arduino Uno</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Embedded C/C++</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Flame Sensor</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface font-code-sm text-code-sm">Relay &amp; Water Pump</span>
+</div>
+</div>
+<div class="px-space-lg py-3 bg-surface-container-lowest/60 flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">terminal</span>
+              Circuit Schematics
+            </a>
+<a class="inline-flex items-center gap-1.5 font-code-sm text-code-sm text-primary-container hover:text-primary transition-colors font-medium" href="#">
+<span>Hardware Demo</span>
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 05: CREDENTIALS & HONORS -->
+<section class="pt-space-xl flex flex-col gap-space-lg" id="certifications">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">// 05. CREDENTIALS &amp; HONORS</span>
+<div class="h-0.5 w-12 bg-primary-container/40"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">
+          Verified Certifications &amp; Hackathons
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl">
+          National competitive qualifications, industry skill credentials, and national engineering hackathon recognitions.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Cert 1: NPTEL -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">verified</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase">NPTEL / IIT CERTIFICATION</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Programming, Data Structures and Algorithms Using Python
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Certified by the National Programme on Technology Enhanced Learning (NPTEL), covering algorithmic complexity, graph traversal, and recursive data structures.
+            </p>
+</div>
+<div class="pt-2 border-t-0 flex items-center justify-between text-code-sm font-code-sm">
+<span class="text-on-surface-variant">Ministry of Education</span>
+<span class="text-primary-container font-semibold">Verified</span>
+</div>
+</div>
+<!-- Cert 2: IBM SkillsBuild -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">code</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase">IBM SKILLSBUILD</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Python Application &amp; Analytics
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Official industry technical certification verifying Python programming competency, file system pipelines, exception paradigms, and computational problem solving.
+            </p>
+</div>
+<div class="pt-2 flex items-center justify-between text-code-sm font-code-sm">
+<span class="text-on-surface-variant">IBM Global Credential</span>
+<span class="text-primary-container font-semibold">Credentialed</span>
+</div>
+</div>
+<!-- Cert 3: Wadhwani Foundation -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">lightbulb</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase">WADHWANI FOUNDATION</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Innovation &amp; Entrepreneurship
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Professional credential in design thinking, customer empathy validation, product architecture lifecycles, and technology venture development.
+            </p>
+</div>
+<div class="pt-2 flex items-center justify-between text-code-sm font-code-sm">
+<span class="text-on-surface-variant">Global Enterprise</span>
+<span class="text-primary-container font-semibold">Certified</span>
+</div>
+</div>
+<!-- Cert 4: SIH Hackathon -->
+<div class="p-space-lg rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">emoji_events</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary uppercase">GOVERNMENT OF INDIA</span>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">
+              Smart India Hackathon (SIH)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Participation &amp; Finalist Certificate in India's premier nationwide innovation hackathon solving critical digital governance and technical problem statements.
+            </p>
+</div>
+<div class="pt-2 flex items-center justify-between text-code-sm font-code-sm">
+<span class="text-on-surface-variant">National Level</span>
+<span class="text-primary-container font-semibold">Finalist Node</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 06: INITIATE CONTACT -->
+<section class="pt-space-xl flex flex-col gap-space-lg" id="contact">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-caps text-label-caps text-primary-container tracking-widest uppercase">// 06. INITIATE CONTACT</span>
+<div class="h-0.5 w-12 bg-primary-container/40"></div>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">
+          Let's Build Something Exceptional
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">
+          Whether you have an engineering internship opening for Summer 2026, an upcoming hackathon squad opening, or want to discuss machine learning systems, my transmission channels are always open.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<!-- Direct Channels (Left 5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Email Card with 1-Click Copy -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Email Transmission</span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold truncate select-all">mounikachowdaryk012@gmail.com</span>
+</div>
+</div>
+<button class="p-2 rounded hover:bg-surface-container-high text-primary-container transition-colors" onclick="navigator.clipboard.writeText('mounikachowdaryk012@gmail.com'); showToast();" title="Copy Email">
+<span class="material-symbols-outlined text-[20px]">content_copy</span>
+</button>
+</div>
+<!-- Phone Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Direct Mobile</span>
+<a class="font-code-sm text-code-sm text-on-surface font-semibold hover:text-primary-container transition-colors" href="tel:+917676605466">
+                  +91 76766 05466
+                </a>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px]">verified_user</span>
+</div>
+<!-- GitHub Card -->
+<a class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex items-center justify-between group" href="https://github.com/mounikachowdary686" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0 group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">GitHub Repositories</span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">github.com/mounikachowdary686</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container text-[20px] transition-colors">arrow_outward</span>
+</a>
+<!-- LinkedIn Card -->
+<a class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all duration-300 shadow-md flex items-center justify-between group" href="https://linkedin.com/in/mounika-chowdary-k-051343384/" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0 group-hover:bg-primary-container group-hover:text-on-primary-fixed transition-colors">
+<span class="material-symbols-outlined">hub</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">LinkedIn Network</span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold group-hover:text-primary-container transition-colors">mounika-chowdary-k-051343384</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container text-[20px] transition-colors">arrow_outward</span>
+</a>
+<!-- Location Badge Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-md flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Current Station</span>
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">REVA University Campus, Bangalore, India</span>
+</div>
+</div>
+</div>
+<!-- Terminal Quick Transmission Form (Right 7 Cols) -->
+<div class="lg:col-span-7 rounded-xl bg-surface-container-lowest/90 backdrop-blur-xl shadow-xl flex flex-col justify-between overflow-hidden">
+<!-- Terminal Header -->
+<div class="px-space-md py-3 bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-code-sm text-code-sm text-on-surface font-medium">transmission_packet.sh</span>
+</div>
+<span class="font-label-caps text-label-caps text-outline uppercase">ENCRYPTED PROTOCOL</span>
+</div>
+<!-- Interactive Form Body -->
+<form class="p-space-lg flex flex-col gap-space-md flex-1" id="contact-form" onsubmit="event.preventDefault(); handleSendTransmission();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-code-sm text-code-sm text-on-surface-variant" for="contact-name">sender.name*</label>
+<input class="w-full px-3 py-2.5 rounded bg-surface-container-low text-on-surface font-code-sm text-code-sm focus:outline-none focus:ring-1 focus:ring-primary-container shadow-inner" id="contact-name" placeholder="e.g. Elena Rostova" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-code-sm text-code-sm text-on-surface-variant" for="contact-email">sender.email*</label>
+<input class="w-full px-3 py-2.5 rounded bg-surface-container-low text-on-surface font-code-sm text-code-sm focus:outline-none focus:ring-1 focus:ring-primary-container shadow-inner" id="contact-email" placeholder="e.g. elena@techcorp.io" required="" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-code-sm text-code-sm text-on-surface-variant" for="contact-subject">payload.subject*</label>
+<input class="w-full px-3 py-2.5 rounded bg-surface-container-low text-on-surface font-code-sm text-code-sm focus:outline-none focus:ring-1 focus:ring-primary-container shadow-inner" id="contact-subject" placeholder="e.g. Summer 2026 AI Engineering Internship / Collaboration" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1.5 flex-1">
+<label class="font-code-sm text-code-sm text-on-surface-variant" for="contact-message">payload.body*</label>
+<textarea class="w-full px-3 py-2.5 rounded bg-surface-container-low text-on-surface font-code-sm text-code-sm focus:outline-none focus:ring-1 focus:ring-primary-container shadow-inner resize-none" id="contact-message" placeholder="Type your message, role specifications, or inquiry details..." required="" rows="4"></textarea>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="font-code-sm text-code-sm text-primary-container hidden" id="form-status">
+                ✓ Transmission dispatched successfully!
+              </span>
+<button class="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary-container hover:bg-primary text-on-primary-fixed font-code-lg text-code-lg font-bold shadow-xl transition-all duration-300 ml-auto" type="submit">
+<span>Send Transmission</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- FLOATING TO-TOP QUICK ACTION -->
+<div class="flex justify-center pt-space-lg">
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant hover:text-primary-container font-code-sm text-code-sm transition-all duration-300 shadow-md" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+<span class="material-symbols-outlined text-[18px]">north</span>
+<span>Return to Terminal Origin</span>
+</button>
+</div>
+<!-- TOAST NOTIFICATION -->
+<div class="fixed bottom-6 right-6 px-4 py-2.5 rounded-lg bg-primary-container text-on-primary-fixed font-code-sm text-code-sm font-bold shadow-2xl transition-all duration-300 translate-y-20 opacity-0 pointer-events-none z-50 flex items-center gap-2" id="copy-toast">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Email copied to clipboard!</span>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic Role Typing Effect
+  (function initTypewriter() {
+    const phrases = [
+      "Web Developer // Full-Stack",
+      "Programmer // C++ & Python",
+      "AI & Machine Learning Enthusiast",
+      "Building Scalable Solutions",
+      "REVA University // CSE (AI&ML)"
+    ];
+    let phraseIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const target = document.getElementById("typing-text");
+    if (!target) return;
+
+    function type() {
+      const current = phrases[phraseIndex];
+      if (isDeleting) {
+        target.textContent = current.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        target.textContent = current.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 40 : 80;
+
+      if (!isDeleting && charIndex === current.length) {
+        speed = 2000;
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        speed = 400;
+      }
+
+      setTimeout(type, speed);
+    }
+    type();
+  })();
+
+  // Project Category Filter
+  function filterProjects(category) {
+    const cards = document.querySelectorAll(".project-card");
+    const buttons = document.querySelectorAll("[data-filter-btn]");
+
+    buttons.forEach(btn => {
+      if (btn.getAttribute("data-filter-btn") === category) {
+        btn.className = "px-3 py-1.5 rounded font-code-sm text-code-sm font-semibold bg-primary-container text-on-primary-fixed transition-colors";
+      } else {
+        btn.className = "px-3 py-1.5 rounded font-code-sm text-code-sm font-medium text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors";
+      }
+    });
+
+    cards.forEach(card => {
+      const cat = card.getAttribute("data-category");
+      if (category === "all" || cat === category) {
+        card.style.display = "flex";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  }
+
+  // Toast Trigger for 1-Click Copy
+  function showToast() {
+    const toast = document.getElementById("copy-toast");
+    if (!toast) return;
+    toast.classList.remove("translate-y-20", "opacity-0", "pointer-events-none");
+    toast.classList.add("translate-y-0", "opacity-100");
+
+    setTimeout(() => {
+      toast.classList.remove("translate-y-0", "opacity-100");
+      toast.classList.add("translate-y-20", "opacity-0", "pointer-events-none");
+    }, 2800);
+  }
+
+  // Form Transmission Feedback
+  function handleSendTransmission() {
+    const statusMsg = document.getElementById("form-status");
+    const form = document.getElementById("contact-form");
+    if (statusMsg) {
+      statusMsg.classList.remove("hidden");
+      setTimeout(() => {
+        statusMsg.classList.add("hidden");
+        form.reset();
+      }, 3500);
+    }
+  }
+</script></main><footer class="relative z-10 w-full bg-surface-container-lowest/90 backdrop-blur-xl"><div class="max-w-7xl mx-auto px-margin-sm lg:px-margin py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex flex-col items-center md:items-start gap-space-xs"><div class="flex items-center gap-space-xs"><span class="font-code-lg text-code-lg text-primary-container font-semibold">MK // AI</span><span class="font-code-sm text-code-sm text-on-surface-variant">— Portfolio Terminal</span></div><p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-left">© 2026 Mounika Chowdhary K | Built with passion for technology</p></div><div class="flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-low shadow-[0_0_15px_rgba(0,240,255,0.1)]"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary-container"></span></span><span class="font-label-caps text-label-caps text-primary uppercase">Available for Internships</span></div><div class="flex items-center gap-space-md"><a class="font-code-sm text-code-sm text-on-surface-variant hover:text-primary-container transition-colors" data-path="contact" href="#">GitHub</a><a class="font-code-sm text-code-sm text-on-surface-variant hover:text-primary-container transition-colors" data-path="contact" href="#">LinkedIn</a><a class="font-code-sm text-code-sm text-on-surface-variant hover:text-primary-container transition-colors" data-path="contact" href="#">Email</a></div></div></footer></body></html>
